@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>kjooy0305 — 말로 만드는 사람</title>
-<meta name="description" content="바이브 코더 kjooy0305가 말로 설명해서 만든 앱·도구·이야기 모음.">
-<meta property="og:title" content="kjooy0305 — 말로 만드는 사람">
-<meta property="og:description" content="필요한 게 생기면 AI에게 말로 설명해서 만들고, 직접 써 보면서 고칩니다.">
+<title>김주영 — 말로 만드는 사람</title>
+<meta name="description" content="바이브 코더 김주영(kjooy0305)이 말로 설명해서 만든 앱·도구·이야기 모음.">
+<meta property="og:title" content="김주영 — 말로 만드는 사람">
+<meta property="og:description" content="녹아내리기 전까지 이뤄내보자. 말로 설명해서 만든 앱·도구·이야기 모음.">
 <meta name="theme-color" content="#f6f4ee">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111'/%3E%3Crect x='7' y='20' width='18' height='4' fill='%23ffe46b'/%3E%3C/svg%3E">
 <style>
@@ -122,13 +122,42 @@ footer{margin-top:clamp(64px,10vw,120px);border-top:1.5px solid var(--rule);padd
 footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:var(--soft);font-size:.88rem}
 footer a{font-weight:700;color:var(--ink)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+[hidden]{display:none!important}
+.motto{margin:30px 0 0;font-size:clamp(1.25rem,3.4vw,1.9rem);font-weight:800;letter-spacing:-.03em;line-height:1.35}
+.motto span{box-shadow:inset 0 -.42em 0 var(--mark)}
+@media (prefers-color-scheme:dark){.motto span{box-shadow:none;border-bottom:3px solid var(--mark);padding-bottom:2px}}
+.pick img{display:block;width:calc(100% + 36px);max-width:none;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;margin:-18px -18px 14px;border-bottom:1.5px solid var(--rule);border-radius:10px 10px 0 0;background:var(--line)}
+.pick .go::after{content:" →"}
+.row h3 a{text-decoration:none;border-bottom:1.5px solid var(--line)}
+.row h3 a:hover{border-bottom-color:var(--mark);background:var(--mark);color:var(--on-mark)}
+.dwrap{max-width:820px;padding-top:34px;min-height:70vh}
+.back{font-size:.9rem;font-weight:700;text-decoration:none}
+.back:hover{background:var(--mark);color:var(--on-mark)}
+.dk{margin-top:36px;color:var(--soft)}
+#detail h1{margin:8px 0 0;font-size:clamp(2rem,7vw,3.6rem);letter-spacing:-.04em;line-height:1.1;font-weight:900}
+.dlead{margin:16px 0 0;font-size:1.1rem;color:var(--soft);max-width:36em}
+.dl{justify-content:flex-start!important;margin-top:20px;display:flex;gap:8px;flex-wrap:wrap}
+.dl .btn{font-size:.95rem;padding:8px 16px}
+.dshot{display:block;margin-top:30px;border:1.5px solid var(--rule);border-radius:12px;overflow:hidden;background:var(--line)}
+.dshot img{display:block;width:100%;height:auto}
+#detail h2{margin:44px 0 12px;font-size:1.25rem;letter-spacing:-.02em;padding-top:14px;border-top:1.5px solid var(--rule)}
+.feat{margin:0;padding:0;list-style:none}
+.feat li{padding:10px 0 10px 1.4em;border-bottom:1px solid var(--line);position:relative}
+.feat li::before{content:"";position:absolute;left:0;top:1.15em;width:.6em;height:.28em;background:var(--mark);outline:1px solid var(--rule)}
+.why{margin:0;max-width:36em}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:56px}
+.pn a{border:1.5px solid var(--rule);border-radius:10px;padding:12px 14px;text-decoration:none;font-weight:700;background:var(--card)}
+.pn a:last-child{text-align:right}
+.pn a:hover{box-shadow:3px 3px 0 var(--rule)}
+.pn small{display:block;font-weight:400;color:var(--soft);font-size:.78rem}
 </style>
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
-    <a class="id" href="#top">kjooy0305<i></i></a>
+    <a class="id" href="#top">김주영<i></i></a>
     <nav>
       <a href="#how">방식</a>
       <a href="#all">만든 것</a>
@@ -139,10 +168,12 @@ footer a{font-weight:700;color:var(--ink)}
 </header>
 
 <main id="top">
+<div id="home">
   <div class="wrap hero">
-    <div class="mono">VIBE CODER · kjooy0305</div>
+    <div class="mono">VIBE CODER · 김주영 · kjooy0305</div>
     <h1>코드는 AI가,<br><mark>무엇을 만들지</mark>는<br>내가.</h1>
     <p class="lead">필요한 게 생기면 <b>말로 설명해서 만듭니다.</b> 눌러 볼 수 있는 시안부터 받아 고르고, 폰에 깔아 직접 써 보고, 이상한 점을 다시 말해서 고칩니다. 그렇게 만든 앱·도구·이야기를 여기 모았습니다.</p>
+    <p class="motto"><span>“녹아내리기 전까지 이뤄내보자.”</span></p>
     <div class="prompt" aria-hidden="true">
       <span class="gt">&gt;</span>
       <div><span id="typed"></span><small>지금까지 만든 것들</small></div>
@@ -169,7 +200,7 @@ footer a{font-weight:700;color:var(--ink)}
   </div></section>
 
   <section id="picks"><div class="wrap">
-    <div class="h"><h2>먼저 눌러 볼 것</h2><span>설치 없이 지금 열립니다</span></div>
+    <div class="h"><h2>먼저 눌러 볼 것</h2><span>설치 없이 열립니다 · 누르면 자세한 설명</span></div>
     <div class="picks" id="pickBox"></div>
   </div></section>
 
@@ -188,14 +219,16 @@ footer a{font-weight:700;color:var(--ink)}
       <li><time>2026.08</time><div><b>앱 저장소를 열다.</b> <span>TRPG 작성 앱, 소설 창작 위키, 반복 알림, EpubMaker, RandomRead, ShortKey, 분기점 기록기를 한 달 안에 릴리즈. 마인크래프트 학습 저장소와 레이어 그림판도 이때.</span></div></li>
       <li><time>2026.10</time><div><b>웹으로 넓히다.</b> <span>이야기 에디터, Pinpoint, 생각 정리 도구 모음, 음악 이름 관리, 스틱맨 애니메이션. 「끝에 도달하는 이야기」 세계관 작업 시작.</span></div></li>
       <li><time>2026.11</time><div><b>매일 쓰는 것을 만들다.</b> <span>하루 정리, 광고 건너뛰기, 패드 매크로, 화면 유지, APK 추출기. 시안 기록실을 만들고 해커톤 팀 프로젝트에 참여.</span></div></li>
-      <li><time>2026.12</time><div><b>이 사이트.</b> <span>흩어져 있던 것들을 한 곳에 모음.</span></div></li>
+      <li><time>2026.12</time><div><b>내 게임을 위한 엔진.</b> <span>카드 전투 + 픽셀 RPG용 카드픽셀 엔진을 만드는 중. 흩어져 있던 것들은 이 사이트로 모음.</span></div></li>
     </ol>
   </div></section>
+</div>
+<article id="detail" hidden></article>
 </main>
 
 <footer>
   <div class="wrap">
-    <span>kjooy0305 · 말로 만든 것들</span>
+    <span>김주영 · 녹아내리기 전까지 이뤄내보자</span>
     <span><a href="https://github.com/kjooy0305">github.com/kjooy0305</a></span>
   </div>
 </footer>
@@ -204,48 +237,71 @@ footer a{font-weight:700;color:var(--ink)}
 (function(){
   var P='https://kjooy0305.github.io/', G='https://github.com/kjooy0305/';
   var A=G+'i_make_a_app', R=A+'/releases?q=';
-  // t: web 바로 열림 / android / pc / story 이야기·게임 / mock 시안·실험
-  // open 열기, get 받기(릴리즈), code 저장소, pick 먼저 볼 것
+  // s: 주소·그림 이름(shots/s.jpg) / t: web 바로 열림, android, pc, story 이야기·게임, mock 시안·실험
+  // open 열기, get 받기(릴리즈), code 저장소, pick 먼저 볼 것, rel 1이면 i_make_a_app 릴리즈에서 최신 버전을 읽음
+  // f: 상세 화면의 기능 목록, why: 만든 이유(적으면 상세 화면에 나옴), shot 0이면 그림 없음
   var D=[
-    {n:'나만의 이야기 에디터',d:'페이지와 선택지로 분기형 텍스트 게임을 쓰고 그 자리에서 플레이. 랜덤 이벤트, 아이템·상태, 분기도, 내장 튜토리얼.',k:'웹',t:['web','story'],open:P+'i_make_a_app/storyeditor/',code:A+'/tree/main/storyeditor',pick:1},
-    {n:'하루 정리',d:'기록 → 아침·저녁 정리 → 회고 → 장기 목표까지 하루를 닫는 흑백 안드로이드 앱. 시안은 웹에서 눌러 볼 수 있음.',k:'Android',v:'v1.2.0',t:['android','web'],open:P+'i_make_a_app/dayclean/mock/',openL:'시안',get:R+'dayclean',pick:1},
-    {n:'광고 건너뛰기',d:'유튜브 광고의 건너뛰기 버튼을 대신 눌러 주는 접근성 앱 + 브라우저 확장 + 유저스크립트.',k:'Android · 브라우저',v:'v1.5.1',t:['android','pc','web'],open:P+'i_make_a_app/adskip/',openL:'설명',get:R+'adskip'},
-    {n:'소설 키워드 분석기',d:'TXT·ePub 소설에서 등록한 키워드가 몇 번, 어디에 몰려 나오는지 세고 호감·불호로 걸러 주는 분석기.',k:'웹 · Android',v:'v1.2.1',t:['web','android','story'],open:P+'i_make_a_app/keywordscan/web/',get:R+'keywordscan',pick:1},
-    {n:'패드 매크로',d:'터치·대기·캡쳐를 순서대로 자동 실행. 화면을 직접 눌러 녹화하면 그대로 단계가 됨.',k:'Android',v:'v1.0.0',t:['android'],get:R+'padmacro'},
-    {n:'화면 유지',d:'전원 버튼을 누르기 전에는 화면이 저절로 꺼지지 않게. 유지 시간 지정 가능.',k:'Android',v:'v1.0.0',t:['android'],get:R+'screenkeep'},
-    {n:'스크립트 TRPG 작성 앱',d:'씬 카드로 TRPG 시나리오를 쓰고 바로 플레이. 캐릭터 시트, 주사위, 내장 시나리오 「독스프」.',k:'Android',v:'v1.0.2',t:['android','story'],get:R+'make123'},
-    {n:'소설 창작 위키',d:'캐릭터·세계관·아이템·스킬을 한곳에 쌓는 창작 위키. 가계도·타임라인 시각화, 탑 등반물 구조.',k:'Android',v:'v1.0.6',t:['android','story'],get:R+'novelwiki'},
-    {n:'분기점 기록기',d:'이야기·게임의 분기 구조를 손가락으로 그려 기록하는 그래프 편집기.',k:'Android',v:'v1.6',t:['android','story'],get:R+'choicetheroute'},
-    {n:'Stick Fighter',d:'키 프레임마다 자세를 잡으면 사이 장면을 이어 주는 스틱맨 애니메이션 만들기.',k:'Android',v:'v8.1.0',t:['android'],get:R+'stickfighter'},
-    {n:'음악 이름 관리',d:'음악 파일의 이름만 목록으로 관리. 같은·비슷한 이름을 가려내고 txt로 추출.',k:'Android',v:'v1.0.0',t:['android','web'],open:P+'i_make_a_app/musiclist/mock/',openL:'시안',get:R+'musiclist'},
-    {n:'APK 추출기',d:'설치된 앱의 APK를 꺼내 저장.',k:'Android',v:'v1.1.0',t:['android'],get:R+'apkextractor'},
-    {n:'EpubMaker',d:'폰에서 EPUB 전자책을 만들고 편집. 챕터, 서식, 글꼴, 이미지, 목차 자동 생성.',k:'Android',v:'v1.0.0',t:['android','story'],get:R+'epubmaker'},
-    {n:'RandomRead',d:'epub·txt를 모아 두고 오늘 읽을 한 권을 무작위로 뽑아 주는 독서 도우미.',k:'Android',v:'v1.0.0',t:['android'],get:R+'randomread'},
-    {n:'반복 알림',d:'요일·시간·간격 조합으로 반복 알림을 만들고 그룹으로 묶어 관리.',k:'Android',v:'v1.0.1',t:['android'],get:R+'repeatalarm'},
-    {n:'ShortKey',d:'단축키를 누르면 정해 둔 앱이 맨 앞에 뜨는 윈도우 트레이 유틸리티.',k:'Windows',v:'v1.0.0',t:['pc'],get:R+'shortkey'},
-    {n:'MP3 플레이어',d:'브라우저에서 바로 쓰는 MP3 플레이어.',k:'웹',t:['web'],open:P+'i_make_a_app/mp3player/',code:A+'/tree/main/mp3player'},
-    {n:'바이브링크',d:'폰·패드에서 주피터 노트북에 연결해 채팅하듯 바이브 코딩하는 앱. 지금은 눌러 볼 수 있는 시안 단계.',k:'시안',t:['web','mock'],open:P+'i_make_a_app/vibelink/mock/',openL:'시안',pick:1},
-    {n:'계층형 아이디어 정리',d:'블록마다 계층을 나눠 적는 아웃라이너. 계층형 텍스트를 붙여 넣으면 블록으로.',k:'웹 도구',t:['web'],open:P+'make_tool/tools/outline/',code:G+'make_tool'},
-    {n:'가지 마인드맵',d:'가지를 끝없이 펼치고 접는 마인드맵. TXT로 내보내 AI에게 그대로 전달.',k:'웹 도구',t:['web'],open:P+'make_tool/tools/mindmap/',code:G+'make_tool',pick:1},
-    {n:'픽셀 아트 스튜디오',d:'16×16·32×32 픽셀 에디터. 캐릭터·무기·몬스터 예시와 기본 틀, PNG/JSON 입출력.',k:'웹 도구',t:['web','story'],open:P+'make_tool/tools/pixel/',code:G+'make_tool'},
-    {n:'Pinpoint',d:'생명 게임, 폭죽, 색 물결, 떨어지는 모래, 반응속도 테스트 — 완성된 작은 체험·게임 8개를 바로 플레이.',k:'웹',t:['web','story','mock'],open:P+'pinpoint/',code:G+'pinpoint',pick:1},
-    {n:'레이어 그림판',d:'레이어가 있는 브라우저 그림판.',k:'웹',t:['web'],open:P+'drow/',code:G+'drow'},
-    {n:'시안 기록실',d:'고르거나 확인해야 하는 시안을 모아 두는 곳. 시안에서 고른 결과가 기록으로 남음.',k:'웹',t:['web','mock'],open:P+'testroom/',code:G+'testroom'},
-    {n:'USW SYNC (Coetus)',d:'공강 기반 팀플 일정 조율 앱. 해커톤 팀 프로젝트로, 손그림을 화면 틀 시안으로 옮기고 팀 빌드를 올려 둠.',k:'팀 프로젝트',t:['web','mock'],open:P+'testroom/usw-sync/'},
-    {n:'Minecraft Study Room',d:'데이터팩·리소스팩을 커맨드 기초부터 커스텀 보스·바이옴까지 다루는 학습 저장소. 바로 넣는 zip + 한국어 문서 15개.',k:'마인크래프트',v:'v1.0.0',t:['story'],get:G+'mindcraft_study/releases',code:G+'mindcraft_study'},
-    {n:'끝에 도달하는 이야기',d:'만들고 있는 게임의 세계관 노트. 직접 정한 핵심 설정만 모아 확정본으로 정리 중.',k:'세계관',t:['story'],code:G+'i_can_do_it_game-'}
+    {s:'storyeditor',n:'나만의 이야기 에디터',d:'페이지와 선택지로 분기형 텍스트 게임을 쓰고 그 자리에서 플레이. 랜덤 이벤트, 아이템·상태, 분기도, 내장 튜토리얼.',k:'웹',t:['web','story'],open:P+'i_make_a_app/storyeditor/',code:A+'/tree/main/storyeditor',pick:1,
+      f:['페이지 + 선택지로 이야기를 잇고, 메인·서브·랜덤 이벤트 폴더와 스토리 묶음으로 정리','선택지마다 노출·활성 조건, 얻는·잃는 아이템, 상태값 변화, 확률·아이템 분기','랜덤 이벤트: 후보 묶음에서 1~3개처럼 범위로 뽑아 차례로 진행','분기도 화면에서 이전 이야기 → 지금 페이지 → 도착 페이지를 한눈에','모든 기능을 단원별로 눌러 보는 고정 튜토리얼, 🎒 아이템·상태 창, 미리보기와 검사']},
+    {s:'dayclean',n:'하루 정리',d:'기록 → 아침·저녁 정리 → 회고 → 장기 목표까지 하루를 닫는 흑백 안드로이드 앱. 시안은 웹에서 눌러 볼 수 있음.',k:'Android',v:'v1.2.0',rel:1,t:['android','web'],open:P+'i_make_a_app/dayclean/mock/',openL:'시안',get:R+'dayclean',pick:1,
+      f:['아침 정리 07:00 · 저녁 정리 19:00 · 회고 22:00 이 기본, 정리 시간은 더 만들 수 있음','적어 둔 것은 정리 시간부터 10분마다 하나씩 알림, 쉬는 시간에는 조용히','회고에서 끝내기 / 넘기기 — 넘긴 것은 다음 날 연노랑으로','자정에 그날 기록이 메모리로 이동','1주·1달·1년 장기 목표와 주기적인 점검']},
+    {s:'adskip',n:'광고 건너뛰기',d:'유튜브 광고의 건너뛰기 버튼을 대신 눌러 주는 접근성 앱 + 브라우저 확장 + 유저스크립트.',k:'Android · 브라우저',v:'v1.5.1',rel:1,t:['android','pc','web'],open:P+'i_make_a_app/adskip/',openL:'설명',get:R+'adskip',
+      f:['안드로이드: 접근성 서비스가 화면의 건너뛰기 버튼을 찾아 대신 누름','PC: 브라우저 확장과 유저스크립트','‘이어서 시청하시겠어요?’ 창도 자동으로 넘김','화면 안에서만 동작하고 어디에도 데이터를 보내지 않음']},
+    {s:'keywordscan',n:'소설 키워드 분석기',d:'TXT·ePub 소설에서 등록한 키워드가 몇 번, 어디에 몰려 나오는지 세고 호감·불호로 걸러 주는 분석기.',k:'웹 · Android',v:'v1.2.1',rel:1,t:['web','android','story'],open:P+'i_make_a_app/keywordscan/web/',get:R+'keywordscan',pick:1,
+      f:['수십 개 키워드를 본문 한 번 훑으며 동시에 집계 (유의어 합산, 띄어쓰기 무시)','등장 횟수, 1만 자당 빈도, 10개 구간별 분포','키워드를 호감 / 일반 / 불호로 나눠 검색 필터와 분석에 함께 사용','비슷한 파일명 중복 경고, 100개 이상 대량 업로드 대기열','검색 결과를 제목 목록 txt로 추출']},
+    {s:'padmacro',n:'패드 매크로',d:'터치·대기·캡쳐를 순서대로 자동 실행. 화면을 직접 눌러 녹화하면 그대로 단계가 됨.',k:'Android',v:'v1.0.0',rel:1,t:['android'],get:R+'padmacro',
+      f:['단계: 터치 · 길게 누르기 · 밀기 · 대기 n초 · 화면 캡쳐 · 글자 찾아 누르기','녹화: 화면을 직접 누르면 그대로 단계로 기록','어느 화면에서나 쓰는 떠 있는 조작판','볼륨 아래 두 번으로 멈춤']},
+    {s:'screenkeep',n:'화면 유지',d:'전원 버튼을 누르기 전에는 화면이 저절로 꺼지지 않게. 유지 시간 지정 가능.',k:'Android',v:'v1.0.0',rel:1,t:['android'],get:R+'screenkeep',
+      f:['켜 두면 자동 꺼짐이 막히고, 전원 버튼은 평소처럼 동작','유지 시간: 계속 / 15분 ~ 4시간 / 직접 입력','시간이 끝나면 저절로 해제']},
+    {s:'make123',n:'스크립트 TRPG 작성 앱',d:'씬 카드로 TRPG 시나리오를 쓰고 바로 플레이. 캐릭터 시트, 주사위, 내장 시나리오 「독스프」.',k:'Android',v:'v1.0.2',rel:1,t:['android','story'],get:R+'make123',
+      f:['번호 단락으로 씬을 쓰고 선택지를 연결하는 씬 카드 에디터','조건부 선택지 잠금, 플래그·아이템, 트리거(HP≤0 → 즉사 씬)','능력치를 자유롭게 넣는 캐릭터 시트와 d4~d100 주사위','내장 시나리오 「독스프」(약 71씬)와 솔로 플레이, 4가지 엔딩','씬 흐름 그래프']},
+    {s:'novelwiki',n:'소설 창작 위키',d:'캐릭터·세계관·아이템·스킬을 한곳에 쌓는 창작 위키. 가계도·타임라인 시각화, 탑 등반물 구조.',k:'Android',v:'v1.0.6',rel:1,t:['android','story'],get:R+'novelwiki',
+      f:['캐릭터 프로필: 능력치·외형·관계·배경','세계관: 국가·종족·길드·신·별자리','탑 등반물 전용 구조: 층·게이트·함정·퀘스트','가계도, 이벤트 그래프, 타임라인','소설 뷰어, 전체 검색, 즐겨찾기']},
+    {s:'choicetheroute',n:'분기점 기록기',d:'이야기·게임의 분기 구조를 손가락으로 그려 기록하는 그래프 편집기.',k:'Android',v:'v1.6',rel:1,t:['android','story'],get:R+'choicetheroute',
+      f:['분기점을 화면에서 바로 추가하고 끌어서 이동','순방향·역방향·자기참조 연결, 직선 / S자 곡선','교차를 줄여 주는 자동 정리','노드마다 제목과 본문, JSON 내보내기·가져오기']},
+    {s:'stickfighter',n:'Stick Fighter',d:'키 프레임마다 자세를 잡으면 사이 장면을 이어 주는 스틱맨 애니메이션 만들기.',k:'Android',v:'v8.1.0',rel:1,t:['android'],get:R+'stickfighter',
+      f:['키 프레임 사이 장면을 자동으로 이어 줌','화면 전체가 편집 영역, 두 손가락 확대·축소','이전 장면이 회색 밑그림으로 깔림','장면 창과 미리보기 창']},
+    {s:'musiclist',n:'음악 이름 관리',d:'음악 파일의 이름만 목록으로 관리. 같은·비슷한 이름을 가려내고 txt로 추출.',k:'Android',v:'v1.0.0',rel:1,t:['android','web'],open:P+'i_make_a_app/musiclist/mock/',openL:'시안',get:R+'musiclist',
+      f:['같은 이름은 따로 저장 / 덮어쓰기 / 지우기 중에서 선택','비슷한 이름은 다른 음악인지 확인하고 묶음으로 보관','이름·가수 검색과 정렬','목록 txt 추출, 이름 복사']},
+    {s:'apkextractor',n:'APK 추출기',d:'설치된 앱의 APK를 꺼내 저장.',k:'Android',v:'v1.1.0',rel:1,t:['android'],get:R+'apkextractor'},
+    {s:'epubmaker',n:'EpubMaker',d:'폰에서 EPUB 전자책을 만들고 편집. 챕터, 서식, 글꼴, 이미지, 목차 자동 생성.',k:'Android',v:'v1.0.0',rel:1,t:['android','story'],get:R+'epubmaker',
+      f:['새 EPUB 만들기, 기존 파일 열어 수정','챕터별 집필','굵게·기울임·밑줄·정렬, 내장 글꼴과 커스텀 폰트','이미지 삽입, 목차 자동 생성']},
+    {s:'randomread',n:'RandomRead',d:'epub·txt를 모아 두고 오늘 읽을 한 권을 무작위로 뽑아 주는 독서 도우미.',k:'Android',v:'v1.0.0',rel:1,t:['android'],get:R+'randomread',
+      f:['epub / txt 여러 개 한 번에 추가','무작위로 한 권 뽑기','가나다순 정렬, 목록 txt 내보내기']},
+    {s:'repeatalarm',n:'반복 알림',d:'요일·시간·간격 조합으로 반복 알림을 만들고 그룹으로 묶어 관리.',k:'Android',v:'v1.0.1',rel:1,t:['android'],get:R+'repeatalarm',
+      f:['요일·시간·간격 조합','그룹으로 묶어 한 번에 켜고 끄기','재부팅 후 자동 복구','원하는 소리 파일을 알림음으로']},
+    {s:'shortkey',n:'ShortKey',d:'단축키를 누르면 정해 둔 앱이 맨 앞에 뜨는 윈도우 트레이 유틸리티.',k:'Windows',v:'v1.0.0',rel:1,t:['pc'],get:R+'shortkey',
+      f:['Ctrl+Alt+N 같은 전역 단축키','exe · 바로가기 · UWP 앱 · 설정 URI까지 실행','실행한 앱이 모든 창 앞으로','트레이 상주, 설치 없는 단일 exe']},
+    {s:'mp3player',n:'MP3 플레이어',d:'브라우저에서 바로 쓰는 MP3 플레이어.',k:'웹',t:['web'],open:P+'i_make_a_app/mp3player/',code:A+'/tree/main/mp3player'},
+    {s:'vibelink',n:'바이브링크',d:'폰·패드에서 주피터 노트북에 연결해 채팅하듯 바이브 코딩하는 앱. 지금은 눌러 볼 수 있는 시안 단계.',k:'시안',t:['web','mock'],open:P+'i_make_a_app/vibelink/mock/',openL:'시안',pick:1,
+      f:['메신저 같은 채팅 화면으로 주피터에 연결','/ 명령어, AI 응답, 바뀐 코드 적용','PC에서 쓴 내용이 실시간으로 보임','노트북 셀 · 파일 화면']},
+    {s:'outline',n:'계층형 아이디어 정리',d:'블록마다 계층을 나눠 적는 아웃라이너. 계층형 텍스트를 붙여 넣으면 블록으로.',k:'웹 도구',t:['web'],open:P+'make_tool/tools/outline/',code:G+'make_tool'},
+    {s:'mindmap',n:'가지 마인드맵',d:'가지를 끝없이 펼치고 접는 마인드맵. TXT로 내보내 AI에게 그대로 전달.',k:'웹 도구',t:['web'],open:P+'make_tool/tools/mindmap/',code:G+'make_tool',pick:1},
+    {s:'pixel',n:'픽셀 아트 스튜디오',d:'16×16·32×32 픽셀 에디터. 캐릭터·무기·몬스터 예시와 기본 틀, PNG/JSON 입출력.',k:'웹 도구',t:['web','story'],open:P+'make_tool/tools/pixel/',code:G+'make_tool'},
+    {s:'pinpoint',n:'Pinpoint',d:'생명 게임, 폭죽, 색 물결, 떨어지는 모래, 반응속도 테스트 — 완성된 작은 체험·게임 8개를 바로 플레이.',k:'웹',t:['web','story','mock'],open:P+'pinpoint/',code:G+'pinpoint',pick:1},
+    {s:'drow',n:'레이어 그림판',d:'레이어가 있는 브라우저 그림판.',k:'웹',t:['web'],open:P+'drow/',code:G+'drow'},
+    {s:'testroom',n:'시안 기록실',d:'고르거나 확인해야 하는 시안을 모아 두는 곳. 시안에서 고른 결과가 기록으로 남음.',k:'웹',t:['web','mock'],open:P+'testroom/',code:G+'testroom'},
+    {s:'uswsync',n:'USW SYNC (Coetus)',d:'공강 기반 팀플 일정 조율 앱. 해커톤 팀 프로젝트로, 손그림을 화면 틀 시안으로 옮기고 팀 빌드를 올려 둠.',k:'팀 프로젝트',t:['web','mock'],open:P+'testroom/usw-sync/'},
+    {s:'cardengine',n:'카드픽셀 엔진',d:'턴제 카드 전투 + 픽셀 RPG를 만들기 위한 나만의 게임 엔진. 노트북에서 돌아가는 데스크톱 앱으로, 지금 만드는 중.',k:'만드는 중',t:['story'],shot:0,
+      f:['엔진 안에서 바로 플레이하고, 게임만 따로 내보내 실행','카드 기믹(언제 → 무엇), 바닥 덫, 인챈트 중첩, 카드 합성','맵 · 캐릭터 · 대화 연출 · 픽셀 아트 편집','엔진 안에서 코딩하고 AI에게 말로 시키기']},
+    {s:'mindcraft',n:'Minecraft Study Room',d:'데이터팩·리소스팩을 커맨드 기초부터 커스텀 보스·바이옴까지 다루는 학습 저장소. 바로 넣는 zip + 한국어 문서 15개.',k:'마인크래프트',v:'v1.0.0',t:['story'],shot:0,get:G+'mindcraft_study/releases',code:G+'mindcraft_study'},
+    {s:'endstory',n:'끝에 도달하는 이야기',d:'만들고 있는 게임의 세계관 노트. 직접 정한 핵심 설정만 모아 확정본으로 정리 중.',k:'세계관',t:['story'],shot:0,code:G+'i_can_do_it_game-'}
   ];
   var F=[['all','전체'],['web','바로 열리는 것'],['android','안드로이드 앱'],['story','이야기·게임'],['mock','시안·실험']];
   var $=function(id){return document.getElementById(id)};
   function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
   function has(p,f){return f==='all'||p.t.indexOf(f)>=0}
-
-  $('nAll').textContent=D.length;
-  $('nRel').textContent=D.filter(function(p){return p.v}).length;
-  $('nWeb').textContent=D.filter(function(p){return p.open}).length;
+  function shot(p){return p.open&&p.shot!==0?'shots/'+p.s+'.jpg':''}
+  function links(p){
+    var L='';
+    if(p.open)L+='<a class="btn main" href="'+p.open+'">'+(p.openL||'열기')+' ↗</a>';
+    if(p.get)L+='<a class="btn" href="'+p.get+'">받기 ↓</a>';
+    if(p.code)L+='<a class="btn" href="'+p.code+'">코드</a>';
+    return L;
+  }
 
   $('pickBox').innerHTML=D.filter(function(p){return p.pick}).map(function(p){
-    return '<a class="pick" href="'+p.open+'"><span class="k">'+esc(p.k)+'</span><h3>'+esc(p.n)+'</h3><p>'+esc(p.d)+'</p><span class="go">'+(p.openL==='시안'?'시안 열기':'열기')+'</span></a>';
+    return '<a class="pick" href="#/'+p.s+'"><img src="'+shot(p)+'" alt="'+esc(p.n)+' 화면" loading="lazy" width="960" height="600"><span class="k">'+esc(p.k)+'</span><h3>'+esc(p.n)+'</h3><p>'+esc(p.d)+'</p><span class="go">자세히</span></a>';
   }).join('');
 
   var cur='all';
@@ -254,16 +310,15 @@ footer a{font-weight:700;color:var(--ink)}
     return '<button class="chip" data-f="'+f[0]+'" aria-pressed="'+(f[0]===cur)+'">'+f[1]+'<em>'+c+'</em></button>';
   }).join('');
   function draw(){
+    $('nAll').textContent=D.length;
+    $('nRel').textContent=D.filter(function(p){return p.v}).length;
+    $('nWeb').textContent=D.filter(function(p){return p.open}).length;
     var q=$('q').value.trim().toLowerCase();
     var out=[];
     D.forEach(function(p,i){
       if(!has(p,cur))return;
       if(q&&(p.n+' '+p.d+' '+p.k).toLowerCase().indexOf(q)<0)return;
-      var L='';
-      if(p.open)L+='<a class="btn main" href="'+p.open+'">'+(p.openL||'열기')+' ↗</a>';
-      if(p.get)L+='<a class="btn" href="'+p.get+'">받기 ↓</a>';
-      if(p.code)L+='<a class="btn" href="'+p.code+'">코드</a>';
-      out.push('<li class="row"><span class="no">'+('0'+(i+1)).slice(-2)+'</span><div><h3>'+esc(p.n)+'</h3>'+(p.v?'<span class="ver">'+p.v+'</span>':'')+'<p>'+esc(p.d)+'</p></div><span class="kind">'+esc(p.k)+'</span><div class="links">'+L+'</div></li>');
+      out.push('<li class="row"><span class="no">'+('0'+(i+1)).slice(-2)+'</span><div><h3><a href="#/'+p.s+'">'+esc(p.n)+'</a></h3>'+(p.v?'<span class="ver">'+esc(p.v)+'</span>':'')+'<p>'+esc(p.d)+'</p></div><span class="kind">'+esc(p.k)+'</span><div class="links">'+links(p)+'</div></li>');
     });
     $('list').innerHTML=out.join('')||'<li class="empty">맞는 것이 없습니다.</li>';
     $('count').textContent=out.length===D.length?D.length+'개':D.length+'개 중 '+out.length+'개';
@@ -276,6 +331,57 @@ footer a{font-weight:700;color:var(--ink)}
   });
   $('q').addEventListener('input',draw);
   draw();
+
+  // 상세 화면: 주소가 #/이름 이면 그 프로젝트만 보여 준다
+  var homeY=0, inDetail=false;
+  function route(){
+    var h=decodeURIComponent(location.hash), p=null;
+    if(h.indexOf('#/')===0)D.forEach(function(x){if(x.s===h.slice(2))p=x});
+    if(p){
+      if(!inDetail)homeY=window.scrollY;
+      var i=D.indexOf(p), prev=D[(i+D.length-1)%D.length], next=D[(i+1)%D.length], img=shot(p);
+      $('detail').innerHTML='<div class="wrap dwrap"><a class="back" href="#all">← 만든 것 전부</a>'
+        +'<div class="mono dk">'+esc(p.k)+(p.v?' · '+esc(p.v):'')+(p.date?' · '+p.date+' 릴리즈':'')+'</div>'
+        +'<h1>'+esc(p.n)+'</h1><p class="dlead">'+esc(p.d)+'</p>'
+        +'<div class="links dl">'+links(p)+'</div>'
+        +(img?'<a class="dshot" href="'+p.open+'"><img src="'+img+'" alt="'+esc(p.n)+' 화면" width="960" height="600"></a>':'')
+        +(p.why?'<h2>왜 만들었나</h2><p class="why">'+esc(p.why)+'</p>':'')
+        +(p.f?'<h2>할 수 있는 것</h2><ul class="feat">'+p.f.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>':'')
+        +'<nav class="pn"><a href="#/'+prev.s+'"><small>← 이전</small>'+esc(prev.n)+'</a><a href="#/'+next.s+'"><small>다음 →</small>'+esc(next.n)+'</a></nav></div>';
+      $('home').hidden=true;$('detail').hidden=false;inDetail=true;
+      document.title=p.n+' — 김주영';
+      window.scrollTo(0,0);
+    }else{
+      var was=inDetail;
+      $('home').hidden=false;$('detail').hidden=true;inDetail=false;
+      document.title='김주영 — 말로 만드는 사람';
+      if(was){
+        var el=h.length>1&&document.getElementById(h.slice(1));
+        if(el&&h!=='#all')el.scrollIntoView();else window.scrollTo(0,homeY);
+      }
+    }
+  }
+  window.addEventListener('hashchange',route);
+  route();
+
+  // 최신 릴리즈 버전을 GitHub에서 읽어 와 덮어쓴다 (실패하면 적어 둔 값 그대로)
+  function applyRel(list){
+    var m={};
+    list.forEach(function(r){
+      var x=/^([a-z0-9]+)-(v[0-9][0-9.]*)/.exec(r.t||'');
+      if(x&&(!m[x[1]]||r.d>m[x[1]].d))m[x[1]]={v:x[2],d:r.d};
+    });
+    D.forEach(function(p){if(p.rel&&m[p.s]){p.v=m[p.s].v;p.date=(m[p.s].d||'').slice(0,10).replace(/-/g,'.')}});
+    draw();if(inDetail)route();
+  }
+  try{
+    var c=JSON.parse(sessionStorage.getItem('rel')||'null');
+    if(c)applyRel(c);
+    else fetch('https://api.github.com/repos/kjooy0305/i_make_a_app/releases?per_page=100').then(function(r){return r.ok?r.json():[]}).then(function(j){
+      var l=j.map(function(r){return{t:r.tag_name,d:r.published_at}});
+      if(l.length){try{sessionStorage.setItem('rel',JSON.stringify(l))}catch(e){}applyRel(l)}
+    }).catch(function(){});
+  }catch(e){}
 
   // 첫 화면 타자기: 만든 것 이름을 차례로
   var names=D.map(function(p){return p.n}), el=$('typed'), ni=0, ci=0, del=false;
