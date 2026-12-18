@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>전체 정리와 첨언 — Merte</title>
+<style>
+:root{--paper:#f6f4ee;--ink:#111110;--soft:#5d5b55;--mark:#ffe46b}
+@media (prefers-color-scheme:dark){:root{--paper:#111110;--ink:#f3f1ea;--soft:#a5a299}}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 "Pretendard","Noto Sans KR",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:720px;margin:0 auto;padding:24px 20px 80px}
+h2{margin:56px 0 8px;padding-top:14px;border-top:1.5px solid var(--ink);font-size:1.5rem}
+main>h2:first-of-type{border:0;margin-top:24px}
+h3{margin:28px 0 6px;font-size:1.08rem}
+p{margin:6px 0}.in{margin-left:1em;color:var(--soft)}ul{padding-left:1.2em;margin:6px 0}
+a{color:inherit}.bar{display:flex;gap:10px;flex-wrap:wrap}
+.bar a{border:1.5px solid var(--ink);border-radius:8px;padding:6px 12px;text-decoration:none;font-weight:700;font-size:.9rem}
+.bar a.m{background:var(--mark);color:#111110;border-color:var(--mark)}
+.score{font-size:3.4rem;font-weight:900;line-height:1.1;margin:20px 0 0}
+.score small{font-size:1rem;color:var(--soft);font-weight:400}
+</style></head><body><main>
+<div class="bar"><a href="../pages.html">← 목록</a><a class="m" href="record.txt" download="merte-record.txt">TXT 받기</a></div>
+<div class="score">48<small> / 100 이상함 점수</small></div>
+<h2>대화 전체 정리와 전문가 첨언</h2>
+<p>기간: 2026-10-22 ~ 12-19 (대화 기록에 적힌 날짜 기준)</p>
+<p>자료: 대화 62개, 입력 622건 (개인정보를 가린 기록에서 정리)</p>
+<p>작성: Claude (AI). 점수와 첨언은 AI 의 의견입니다.</p>
+<h3>한 줄 요약</h3>
+<p>말로 설명해서 앱·게임 엔진·웹사이트를 만들고, 직접 써 보고, 다시 말해서 고치는 바이브 코딩 두 달의 기록.</p>
+<h2>1부. 무엇을 했나</h2>
+<h3>10월 — 시작과 확장</h3>
+<ul>
+<li>깃허브 연결 확인, &quot;커밋·푸시하고 사이트가 열리는 것까지 확인&quot; 원칙 세움</li>
+<li>Pinpoint: Motion Test 에서 고른 작품만 옮겨 모은 사이트</li>
+<li>소설 키워드 분석 앱: 상위·하위 키워드를 하나로 합치고 안드로이드 앱으로 배포</li>
+<li>이야기(분기) 에디터: 분기도, 확대·축소, 랜덤 이벤트, 인벤토리·태그 아이템, 튜토리얼</li>
+<li>학교 공지 순서 분석, 참가 가능한 대회 조사</li>
+<li>하루 정리 앱: 시안 → 수정 → APK 릴리즈. 장기 목표 D-day 기록</li>
+<li>APK 추출기, 음악 이름 관리 시안, 음성 인식 앱(실패로 삭제)</li>
+<li>포즈 모델 추출과 관절 조작 시도, 웹 인체 모델링(포기)</li>
+<li>MP3 플레이어(YP-Q1) 펌웨어 복구 시작</li>
+</ul>
+<h3>11월 — 매일 쓰는 것</h3>
+<ul>
+<li>원커맨드 정리, 계층형 아이디어 노트 도구(접기·복사·TXT 내보내기), 픽셀 아트 스튜디오</li>
+<li>텍스트 게임: 세계관(3제국), 캐릭터 생성, 화면 구성, 텔레그램으로 설정 인터뷰, 배경 목록</li>
+<li>시안 기록실(testroom): 고른 결과가 남는 시안 모음</li>
+<li>해커톤 팀 프로젝트: 계정·팀 공유 서버, 개조 버전 분리, 교수 계정</li>
+<li>화면 꺼짐 방지, PPTX 애니메이션 단계별 PDF 요청, 키워드 분석기 한글 검색 버그 수정</li>
+<li>유튜브 광고 건너뛰기(앱·확장 프로그램), 화면 캡처 매크로, 패드 매크로</li>
+<li>YP-Q1 재도전 후 종료 (복구 실패)</li>
+</ul>
+<h3>12월 — 엔진, 협업, 기록</h3>
+<ul>
+<li>카드픽셀 엔진: 카드 전투 + 픽셀 RPG, 맵 에디터, 대화창, 상점·아티팩트, 웹 구동</li>
+<li>여러 AI 에이전트에게 감찰관·개발자·연출 전문가 역할을 나눠 맡김</li>
+<li>던전 카드 엔진, 카드게임 스타터 팩, 게임 배포</li>
+<li>해커톤: QR 팀 초대, 임시 계정 자동 삭제, 공유 기능, 전후 비교 전시</li>
+<li>화면 녹화 프로그램(EXE): 트레이, 앱 소리만 녹음, 녹화 중 채팅 메모, 버블 연출</li>
+<li>웹소설 저장 앱: 시안 → 안드로이드 → PC</li>
+<li>알림 통제 앱, 다중 계정 앱, APK 수치 편집기</li>
+<li>마인크래프트 명령어·데이터팩 수업 자료</li>
+<li>버츄얼 3D 모델 시도(실패 기록 남김. 눈 파츠가 가장 나았음)</li>
+<li>소개 사이트(main_home), 대화 기록 사이트(study_the_log), 무덤(my_missing_code)</li>
+<li>보드게임 AI 독학 계획 (최종 목표: 네메시스 락다운, 코드는 직접 작성)</li>
+</ul>
+<h2>2부. 전문가 첨언 — 이렇게 하면 더 효율적</h2>
+<h3>잘하고 있는 것 (계속 유지)</h3>
+<ul>
+<li>시안을 먼저 눌러 보고 결정한 뒤 만든다. 가장 좋은 습관입니다.</li>
+<li>&quot;A 는 C, B 는 A&quot; 처럼 선택지로 답한다. 오해가 거의 없습니다.</li>
+<li>참고 이미지·사이트·APK 를 함께 준다.</li>
+<li>실패를 실패라고 기록한다.</li>
+</ul>
+<h3>1. 완료 기준은 한 번만 적어 두기 (Definition of Done)</h3>
+<p>&quot;푸시&quot;가 23건, &quot;릴리즈&quot;가 18건의 입력에 등장합니다.</p>
+<p>CLAUDE.md 에 한 줄이면 됩니다.</p>
+<p class="in">→ &quot;작업이 끝나면 커밋·푸시·배포 확인까지 하고 링크를 준다. 앱은 릴리즈까지.&quot;</p>
+<h3>2. 요청은 네 칸으로</h3>
+<p class="in">[대상] 어느 저장소·화면</p>
+<p class="in">[지금] 무엇이 일어나는지</p>
+<p class="in">[원하는 것] 어떻게 되어야 하는지</p>
+<p class="in">[끝] 무엇을 확인하면 끝인지</p>
+<p>예) &quot;녹화앱 / 채팅창에서 한글 첫 글자가 깨짐 / 바로 조합돼야 함 / &#x27;안녕&#x27;을 쳐서 확인&quot;</p>
+<h3>3. 한 메시지에 한 주제 (또는 번호 목록)</h3>
+<p>긴 문장에 요구 여러 개를 이어 쓰면 빠지는 것이 생깁니다. 번호를 붙이면 결과도 번호로 받을 수 있습니다.</p>
+<h3>4. 큰 것은 MVP 부터</h3>
+<p>&quot;딸깍 하나로 전부&quot;, &quot;95% 정확도까지 무한 반복&quot;은 끝이 없습니다.</p>
+<p>MVP(최소 기능 제품) → 확인 → 확장. 반복 작업에는 종료 조건(횟수·시간)과 잴 수 있는 기준을 정합니다.</p>
+<h3>5. 가능한지부터 묻기 (PoC, 타당성 확인)</h3>
+<p>3D 모델, MP3 펌웨어는 만들기 전에 &quot;2D 그림으로 3D 메시가 되는가&quot;, &quot;부팅 파일 없이 접근되는가&quot;를</p>
+<p>30분짜리 작은 실험으로 먼저 확인했으면 시간을 크게 아꼈습니다.</p>
+<p>이건 AI 책임도 있습니다. 안 되는 것은 AI 가 먼저 분명히 말했어야 합니다.</p>
+<h3>6. &quot;이전으로 돌려&quot;는 브랜치와 태그로</h3>
+<p>새 시도 전에 &quot;브랜치 따서 해&quot; 라고 하면 원본이 안전합니다. 켜고 끄는 개조 버전은 &#x27;기능 플래그&#x27;입니다.</p>
+<h3>7. 지우기 전에 목록 받기 (dry run)</h3>
+<p>&quot;다 지워&quot;, &quot;1주일 안 건드린 것 다&quot;는 되돌리기 어렵습니다. &quot;지울 목록 먼저 보여 줘&quot;를 붙이세요.</p>
+<h3>8. 남의 것이 걸리면 권리부터</h3>
+<p>다른 사람이 만든 앱·콘텐츠·계정이 걸린 작업은 기술보다 약관·저작권·개인정보를 먼저 확인합니다.</p>
+<p>내 것이거나 허락받은 범위에서 하고, 결과물 공개 배포는 신중히 합니다.</p>
+<h3>9. 막힐 때는 화가 난 말 대신 증거</h3>
+<p>&quot;안 돼&quot;보다 &quot;무엇을 눌렀고 / 무엇이 나왔고 / 화면 캡처&quot; 가 해결을 몇 배 빠르게 합니다.</p>
+<p>오류 문구를 그대로 붙여 넣은 때는 잘 풀렸습니다.</p>
+<h2>3부. 말을 짧게 만들어 주는 전문용어</h2>
+<ul>
+<li>&quot;푸시까지, 열리는 것까지 확인&quot;  → 배포 검증까지 (DoD)</li>
+<li>&quot;눌러 볼 수 있는 가짜 화면&quot;  → 인터랙티브 목업 / 프로토타입</li>
+<li>&quot;버튼 누르면 다른 화면&quot;  → 라우팅</li>
+<li>&quot;위에 창 띄우고 뒤는 흐리게&quot;  → 모달 + 배경 블러</li>
+<li>&quot;버튼 누르면 그 내용만 보이게&quot;  → 탭(Tab)</li>
+<li>&quot;덩어리로 접었다 펴기&quot;  → 아코디언 / 트리 접기</li>
+<li>&quot;한글이 ㅇㅏㄴ 처럼 깨짐&quot;  → IME 조합(composition) 이벤트 처리 오류</li>
+</ul>
+<p class="in">(검색·녹화 채팅·웹소설 앱에서 반복된 같은 종류의 문제. 처음부터 &quot;IME 조합 처리해 줘&quot;)</p>
+<ul>
+<li>&quot;관절만 움직이고 몸은 안 따라옴&quot;  → 리깅·스키닝(웨이트) 문제</li>
+<li>&quot;움직이면 가려진 곳이 구멍남&quot;  → 파츠 분리 + 인페인팅</li>
+<li>&quot;카드 내는 그 느낌&quot;  → 게임 필 / 주스: 트윈, 이징, 히트스톱</li>
+<li>&quot;원본 그대로 두고 켜고 끄기&quot;  → 기능 플래그</li>
+<li>&quot;10분 안 쓰면 계정 삭제&quot;  → TTL 만료</li>
+<li>&quot;한 계정은 한 기기만&quot;  → 단일 세션 제한</li>
+<li>&quot;에이전트끼리 나눠 일하고 검사&quot;  → 오케스트레이터-워커, 평가-개선 루프</li>
+<li>&quot;답할 때마다 자동 기록&quot;  → 훅(hook)</li>
+<li>&quot;설치 없이 받아서 바로 실행&quot;  → 포터블 EXE, 릴리즈 자산 직접 링크</li>
+</ul>
+<h2>4부. 이상함 점수</h2>
+<p>0 = 교과서 같은 요청, 100 = 해석 불가. 낮을수록 좋습니다.</p>
+<p>정밀한 측정이 아니라 AI 가 전체 입력을 읽고 매긴 주관적 점수입니다. (자동 시험용 입력은 제외)</p>
+<h3>종합: 48 / 100  — &quot;이상하다기보다, 크게 시키고 짧게 말하는 편&quot;</h3>
+<h3>항목별</h3>
+<ul>
+<li>맞춤법·오타 해독 난이도:  55  (뜻은 거의 통함)</li>
+<li>한 번에 담은 범위:        70  (엔진·3D·펌웨어를 말 몇 줄로)</li>
+<li>완료 조건의 모호함:       50  (시안을 거친 것은 20, 안 거친 것은 75)</li>
+<li>반복·재전송:              35  (똑같은 입력 29건)</li>
+<li>중간에 방향 바꾸기:       45  (써 보고 고치는 방식이라 대체로 정상)</li>
+<li>감정 온도:                40  (막혔을 때만 급상승)</li>
+<li>발상의 특이함:            65  (나쁜 뜻 아님. 직접 쓸 도구를 만드는 쪽)</li>
+</ul>
+<h3>요청별</h3>
+<ul>
+<li>15  시안에서 A/B/C 로 골라 답하기 — 모범</li>
+<li>25  &quot;지운다면 무엇을 지우는지 설명 붙여 줘&quot; — 아주 좋은 요청</li>
+<li>30  녹화앱 단축키·트레이 기능 — 구체적</li>
+<li>55  &quot;네가 감찰관이다 / 개발자다&quot; 역할 부여 — 효과는 있지만 검사 기준을 같이 줘야 함</li>
+<li>65  &quot;3시 30분까지 토큰 다 갈아서 완성해&quot; — 끝의 기준이 시각뿐</li>
+<li>75  &quot;다 지우고 처음부터 다시 쌓는 MP3 펌웨어&quot; — 의욕 대비 난도 최상</li>
+<li>85  &quot;그림 몇 장으로 정확도 95% 이상 3D 버츄얼&quot; — 도구와 방법이 목표에 못 미침 (AI 도 일찍 말렸어야 함)</li>
+</ul>
+<h3>다음에 점수를 낮추는 가장 빠른 방법</h3>
+<p>완료 기준을 CLAUDE.md 에 적기 → 요청에 &quot;어떻게 확인할지&quot; 한 줄 붙이기.</p>
+</main></body></html>
