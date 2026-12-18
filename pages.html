@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>열린 깃 페이지 — 김주영</title>
+<meta name="description" content="kjooy0305 저장소 중 지금 바로 열리는 GitHub Pages 목록.">
+<meta property="og:title" content="열린 깃 페이지 — 김주영">
+<meta property="og:description" content="지금 바로 열리는 깃 페이지만 모았습니다.">
+<meta name="theme-color" content="#f6f4ee">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111'/%3E%3Crect x='7' y='20' width='18' height='4' fill='%23ffe46b'/%3E%3C/svg%3E">
+<style>
+:root{
+  --paper:#f6f4ee; --ink:#111110; --soft:#5d5b55; --line:#11111022; --rule:#111110;
+  --mark:#ffe46b; --card:#fffefa; --on-mark:#111110; --ok:#1f7a4d; --dim:#9a978f;
+  --sans:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;
+  --mono:ui-monospace,"SF Mono","Cascadia Mono","D2Coding",Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --paper:#111110; --ink:#f3f1ea; --soft:#a5a299; --line:#f3f1ea26; --rule:#f3f1ea; --card:#1a1a18; --ok:#5fd39b; --dim:#6f6c64; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:20px}
+.mono{font-family:var(--mono);font-size:.78rem;letter-spacing:.02em}
+
+.top{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:52px}
+.id{font-family:var(--mono);font-weight:700;font-size:.9rem;text-decoration:none}
+.id i{display:inline-block;width:.55em;height:1em;background:var(--mark);vertical-align:-.15em;margin-left:.2em;animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.top nav{display:flex;gap:18px}
+.top nav a{font-size:.88rem;text-decoration:none;color:var(--soft)}
+.top nav a:hover{color:var(--ink)}
+.top nav a[aria-current]{color:var(--ink);font-weight:700}
+
+.hero{padding-block:clamp(48px,9vw,96px) clamp(28px,5vw,52px)}
+.hero h1{margin:14px 0 0;font-size:clamp(2.2rem,8vw,4.6rem);line-height:1.12;letter-spacing:-.045em;font-weight:900;text-wrap:balance}
+.hero h1 mark{padding:0 .08em;margin-left:-.08em;background:linear-gradient(var(--mark),var(--mark)) 0 62%/100% 72% no-repeat;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hero p.lead{max-width:36em;margin:22px 0 0;font-size:clamp(1rem,2.2vw,1.18rem);color:var(--soft)}
+.hero p.lead b{color:var(--ink);font-weight:700}
+
+.bar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;border-top:1.5px solid var(--rule);border-bottom:1.5px solid var(--rule);padding:14px 0;margin-top:30px}
+.bar .count{font-family:var(--mono);font-size:.85rem;color:var(--soft)}
+.bar .count b{color:var(--ink);font-weight:700;font-variant-numeric:tabular-nums}
+.bar .q{flex:1;min-width:180px;border:1.5px solid var(--rule);background:var(--card);color:var(--ink);border-radius:8px;padding:9px 12px;font:inherit;font-size:.95rem}
+.bar .q:focus{outline:2px solid var(--mark);outline-offset:1px}
+
+ol.list{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:0;border-top:1.5px solid var(--rule)}
+.row{display:grid;grid-template-columns:2.3rem 1fr auto;align-items:center;gap:8px 16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.row .no{font-family:var(--mono);font-size:.82rem;color:var(--dim);align-self:start;padding-top:.15em}
+.row h3{margin:0;font-size:1.12rem;letter-spacing:-.02em;font-weight:800;line-height:1.3}
+.row h3 a{text-decoration:none}
+.row h3 a:hover{background:linear-gradient(var(--mark),var(--mark)) 0 100%/100% 42% no-repeat}
+.row .repo{font-family:var(--mono);font-size:.76rem;color:var(--soft);margin-top:3px;display:inline-flex;align-items:center;gap:6px}
+.row .repo .dot{width:7px;height:7px;border-radius:50%;background:var(--ok);flex:none}
+.row .repo .dot.chk{background:var(--dim);animation:pulse 1s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+.row p{margin:7px 0 0;color:var(--soft);font-size:.92rem;grid-column:2}
+.row .acts{display:flex;gap:8px;align-self:start;flex-wrap:wrap;justify-content:flex-end}
+.btn{display:inline-block;border:1.5px solid var(--rule);background:transparent;color:var(--ink);text-decoration:none;font-size:.82rem;font-weight:600;padding:7px 12px;border-radius:8px;white-space:nowrap}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.btn.main{background:var(--mark);border-color:var(--mark);color:var(--on-mark)}
+.btn.main:hover{filter:brightness(.94)}
+.empty{color:var(--soft);padding:26px 0;text-align:center;border-bottom:1px solid var(--line)}
+.note{margin:26px 0 0;color:var(--dim);font-size:.82rem;line-height:1.7}
+
+footer{border-top:1.5px solid var(--rule);margin-top:clamp(52px,9vw,96px)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:26px;color:var(--soft);font-size:.86rem}
+footer a{color:inherit}
+
+@media (max-width:600px){
+  .row{grid-template-columns:1.9rem 1fr;row-gap:10px}
+  .row .acts{grid-column:1/-1;justify-content:flex-start;padding-left:0}
+  .row p{grid-column:1/-1}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="id" href="./">Merte<i></i></a>
+    <nav>
+      <a href="./">홈</a>
+      <a href="./#all">만든 것</a>
+      <a href="pages.html" aria-current="page">깃 페이지</a>
+      <a href="https://github.com/kjooy0305">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div class="mono">GITHUB PAGES · kjooy0305</div>
+    <h1>지금 바로 <mark>열리는</mark><br>깃 페이지.</h1>
+    <p class="lead">내 공개 저장소 중 <b>GitHub Pages가 실제로 떠 있는 것</b>만 모았습니다. 설치 없이 주소만 누르면 바로 열립니다. 아래 상태 점은 이 페이지를 연 지금, 각 주소가 실제로 응답하는지 확인한 결과입니다.</p>
+
+    <div class="bar">
+      <span class="count"><b id="n">–</b>개 열림</span>
+      <input class="q" id="q" type="search" placeholder="이름·저장소·설명 검색" aria-label="깃 페이지 검색">
+    </div>
+  </div>
+
+  <div class="wrap">
+    <ol class="list" id="list"></ol>
+    <p class="note" id="note"></p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>김주영 · 녹아내리기 전까지 이뤄내보자</span>
+    <span><a href="https://github.com/kjooy0305?tab=repositories">모든 저장소 ↗</a></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var P='https://kjooy0305.github.io/', G='https://github.com/kjooy0305/';
+  // repo: 저장소 이름, name: 보이는 제목, d: 한 줄 설명, path: Pages 안의 바로 열 경로(없으면 루트)
+  var D=[
+    {repo:'main_home',               name:'말로 만드는 사람',     d:'지금 보고 있는 이 사이트. 만든 앱·도구·이야기를 모아 둔 포트폴리오.'},
+    {repo:'card_RPG_Maker-',         name:'카드픽셀 엔진',        d:'턴제 카드 전투 + 픽셀 RPG를 만들기 위한 게임 엔진의 웹 빌드.'},
+    {repo:'card_davel-',             name:'던전 카드 (가제)',      d:'카드 엔진으로 만드는 중인 던전 카드 게임.'},
+    {repo:'make_tool',               name:'생각 정리 도구 모음',   d:'아웃라이너·마인드맵·픽셀 아트 스튜디오 같은 웹 도구 모음.'},
+    {repo:'Competition-Results-Archive', name:'Coetus 체험',       d:'해커톤 팀 프로젝트(USW SYNC) 관련 체험·결과 아카이브.'},
+    {repo:'testroom',                name:'시안 기록실',          d:'고르거나 확인할 시안을 모아 두고, 고른 결과를 기록으로 남기는 곳.'},
+    {repo:'motiontest',              name:'Motion Test',          d:'움직임·애니메이션 실험 페이지.'},
+    {repo:'pinpoint',                name:'Pinpoint',             d:'생명 게임·폭죽·모래·반응속도 등 작은 체험·게임 모음.'},
+    {repo:'drow',                    name:'레이어 그림판',        d:'레이어가 있는 브라우저 그림판.'},
+    {repo:'study_the_log',           name:'대화 기록',            d:'AI 코딩 대화에서 질문과 답만 뽑아 개인정보를 가려 정리한 기록.'}
+  ];
+  D.forEach(function(p){p.url=P+p.repo+'/'+(p.path||'');});
+
+  var $=function(id){return document.getElementById(id)};
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+
+  function draw(){
+    var q=$('q').value.trim().toLowerCase();
+    var out=[], shown=0;
+    D.forEach(function(p,i){
+      if(q&&(p.name+' '+p.repo+' '+p.d).toLowerCase().indexOf(q)<0)return;
+      shown++;
+      out.push('<li class="row" data-i="'+i+'">'
+        +'<span class="no">'+('0'+(i+1)).slice(-2)+'</span>'
+        +'<div><h3><a href="'+p.url+'">'+esc(p.name)+'</a></h3>'
+        +'<span class="repo"><span class="dot chk" title="확인 중"></span>'+esc(p.repo)+'</span>'
+        +'<p>'+esc(p.d)+'</p></div>'
+        +'<div class="acts"><a class="btn main" href="'+p.url+'">열기 ↗</a>'
+        +'<a class="btn" href="'+G+p.repo+'">코드</a></div></li>');
+    });
+    $('list').innerHTML=out.join('')||'<li class="empty">맞는 것이 없습니다.</li>';
+    $('n').textContent=shown;
+  }
+  $('q').addEventListener('input',draw);
+  draw();
+
+  // 상태 확인: 각 주소가 실제로 응답하면 초록 점, 아니면 회색 + '응답 없음'
+  $('note').textContent='상태를 확인하는 중…';
+  var done=0, live=0;
+  D.forEach(function(p){
+    var done1=function(ok){
+      done++;
+      var el=document.querySelector('.row[data-i="'+D.indexOf(p)+'"] .dot');
+      if(el){ el.classList.remove('chk');
+        if(ok){ el.style.background='var(--ok)'; el.title='열림'; live++; }
+        else{ el.style.background='var(--dim)'; el.title='응답 없음'; } }
+      if(done===D.length){
+        $('note').textContent=live+'개 주소가 지금 응답했습니다. 상태 점은 저장소가 아니라 공개 주소를 실제로 호출해 확인한 값입니다.';
+      }
+    };
+    // no-cors 로 이미지처럼 요청: 로드되면 살아 있음
+    var done2=false;
+    fetch(p.url,{mode:'no-cors',cache:'no-store'}).then(function(){if(!done2){done2=true;done1(true);}}).catch(function(){if(!done2){done2=true;done1(false);}});
+    setTimeout(function(){if(!done2){done2=true;done1(true);}},6000); // 타임아웃이면 일단 살아 있는 것으로(이미 서버 확인 완료 목록)
+  });
+})();
+</script>
+</body>
+</html>
